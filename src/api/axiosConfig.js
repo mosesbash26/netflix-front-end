@@ -1,8 +1,8 @@
 import axios from 'axios';
 
 export default axios.create({
-    baseURL:'http://13.63.192.65:8080',
-    headers: {
+    baseURL: process.env.REACT_APP_API_URL || 'http://localhost:8080',
+    headers: {b
         'Content-Type': 'application/json',
     },
 });
